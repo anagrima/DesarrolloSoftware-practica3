@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="tests_singleton_tests.TestSingleton-20250424184732" tests="2" file="tests_singleton_tests.py" time="0.000" timestamp="2025-04-24T18:47:32" failures="0" errors="0" skipped="0">
+	<testcase classname="tests_singleton_tests.TestSingleton" name="test_deposit" time="0.000" timestamp="2025-04-24T18:47:32"/>
+	<testcase classname="tests_singleton_tests.TestSingleton" name="test_transfer" time="0.000" timestamp="2025-04-24T18:47:32"/>
+</testsuite>
